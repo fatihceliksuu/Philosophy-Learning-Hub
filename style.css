@@ -1,0 +1,103 @@
+body {
+    background-image: url(https://wallpapercat.com/w/full/8/7/7/194290-3840x2160-desktop-4k-outer-space-wallpaper-photo.jpg);
+    background-color: #222;
+    background-attachment: fixed;
+    background-repeat: repeat-x;
+    background-size: 50% 50%;
+    background-position: 50%;
+}
+
+.header {
+    font-size: 17px;
+    text-align: center;
+    background-attachment: fixed;
+    line-height: 0.65;
+    color: white;
+    padding-top: 0px;
+}
+
+#betreff {
+    margin-top: 0px;
+}
+
+span {
+    font-style: italic;
+    color: #fdfd6a;
+}
+
+#nonitalic {
+    font-family: "Copperplate Gothic Std";
+    font-style: normal;
+    font-size: 80px;
+    color: white;
+}
+
+#kleiner {
+    font-size: 25px;
+    font-style: normal;
+    color: #fdfd6a;
+    font-family: "Copperplate Gothic Light";
+}
+
+#text {
+    line-height: 1;
+}
+
+.content {
+    background-color: rgba(35, 35, 35, 0.9);
+    height: 150vh;
+    width: 190vh;
+    margin: auto;
+    border-style: solid;
+    border-width: thin;
+    border-color: rgb(72, 72, 72);
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+    font-size: large;
+    padding: 20px 20px 150px 20px;
+}
+
+.footer {
+    font-size: 15px;
+    color: white;
+    text-align: center;
+    background-attachment: fixed;
+}
+
+p {
+    color: #cacaca;
+}
+
+.weiß {
+    color: white;
+    font-style: normal;
+}
+
+h2 {
+    font-family: Cambria;
+    font-style: italic;
+    color: white
+}
+
+hr {
+    color: rgb(106, 106, 106);
+}
+
+a {
+    color: #cacaca;
+    background-color: transparent;
+    text-decoration: underline;
+    text-decoration-color: #919191;
+}
+
+a:hover {
+    color: #fdfd6a;
+    background-color: transparent;
+    text-decoration: underline;
+}
+
+li {
+    list-style: none;
+    font-family: Arial;
+}
